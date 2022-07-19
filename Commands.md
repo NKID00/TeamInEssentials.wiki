@@ -109,6 +109,9 @@ Requires permission level 2 or higher.
 [WIP] `//waypoint receive <name>`
 - Receive the global waypoint with the name as a shared waypoint in the chat exclusively for the command source player.
 
+[WIP] `//waypoint rename <name> <new name>`
+- Rename the global waypoint.
+
 [WIP] `//waypoint remove <name>`
 - Remove the global waypoint with the name.
   - Players can only remove waypoints that added by themselves. Operators with permission level 2 or higher are not restricted.
