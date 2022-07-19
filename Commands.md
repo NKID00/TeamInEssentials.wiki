@@ -8,7 +8,7 @@
 
 ### `//note` - notes per player
 
-[WIP] `//note`
+[WIP] `//note [list]`
 - List notes.
 
 [WIP] `//note info <index>`
@@ -22,7 +22,7 @@
 
 ### `//notice` - global notices
 
-[WIP] `//notice`
+[WIP] `//notice [list]`
 - List notices.
 
 [WIP] `//notice info <index>`
@@ -61,7 +61,7 @@ Requires permission level 2 or higher.
 
 ### `//task` - global tasks
 
-[WIP] `//task`
+[WIP] `//task [list]`
 - List tasks.
 
 [WIP] `//task info <index>`
@@ -94,7 +94,7 @@ Requires permission level 2 or higher.
 
 ### `//waypoint` - global waypoints
 
-[WIP] `//waypoint`
+[WIP] `//waypoint [list]`
 - List global waypoints.
 
 [WIP] `//waypoint info <name>`
