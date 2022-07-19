@@ -103,8 +103,11 @@ Requires permission level 2 or higher.
 [WIP] `//waypoint add`
 - Look for the latest shared waypoint in the chat and add it to global waypoints.
 
-[WIP] `//waypoint add <name> <position>`
-- Add a new waypoint to global waypoints manually.
+[WIP] `//waypoint add <name>`
+- Add the player's position as a new global waypoint manually.
+
+[WIP] `//waypoint add <name> [<position>]`
+- Add a new global waypoint manually.
 
 [WIP] `//waypoint receive <name>`
 - Receive the global waypoint with the name as a shared waypoint in the chat exclusively for the command source player.
@@ -114,4 +117,4 @@ Requires permission level 2 or higher.
 
 [WIP] `//waypoint remove <name>`
 - Remove the global waypoint with the name.
-  - Players can only remove waypoints that added by themselves. Operators with permission level 2 or higher are not restricted.
+  - Players can only remove waypoints added by themselves. Operators with permission level 2 or higher are not restricted.
