@@ -2,6 +2,6 @@ Welcome to the minimal-teleportation wiki!
 
 - [Roadmap](https://github.com/NKID00/minimal-teleportation/issues/2)
 
-- [Commands](./Commands.md)
+- [Commands](https://github.com/NKID00/minimal-teleportation/wiki/Commands)
 
-- [Global Options](./Global%20Options.md)
+- [Global Options](https://github.com/NKID00/minimal-teleportation/wiki/Global-Options)
