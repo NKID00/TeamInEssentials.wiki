@@ -59,7 +59,7 @@ Requires permission level 2 or higher.
 [WIP] `//options <option> <value>`
 - Set value of the option.
 
-### //task - global tasks
+### `//task` - global tasks
 
 [WIP] `//task`
 - List tasks.
@@ -77,22 +77,22 @@ Requires permission level 2 or higher.
 [WIP] `//task mark <index> [<state>]`
 - Mark the task with the index number as finished or as the state.
 
-### //tp - teleport
+### `//tp` - teleport
 
 `//tp <player>`
 - Teleport or send a teleport request to the player according to the global options.
 
-### //tpa - accept teleport request
+### `//tpa` - accept teleport request
 
 `//tpa`
 - Accept the teleport request.
 
-### //tpr - refuse teleport request
+### `//tpr` - refuse teleport request
 
 `//tpr`
 - Refuse the teleport request.
 
-### //waypoint - global waypoints
+### `//waypoint` - global waypoints
 
 [WIP] `//waypoint`
 - List global waypoints.
